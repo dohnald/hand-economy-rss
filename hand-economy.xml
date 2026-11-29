@@ -16,6 +16,19 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 11/28(토) 미중회담 결국 미국이 졌다고? - 박정호 명지대 교수</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+[역시나 박정호]
+미중회담 결국 미국이 졌다고? 
+- 박정호 명지대 교수]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261128.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:34</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261128.mp3</guid>
+      <pubDate>Sat, 28 Nov 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 11/27(금) 고금리는 계속된다 - 김명실 연구위원 (iM증권)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19951,17 +19964,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411(1).mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411(1).mp3</guid>
       <pubDate>Fri, 11 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/10(목) 부동산 쏠림 현상, 해법 있을까? (최용훈 국장)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-부동산 쏠림 현상, 해법 있을까?
-- 최용훈 한국은행 금융시장국장]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250410.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250410.mp3</guid>
-      <pubDate>Thu, 10 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
