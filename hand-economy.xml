@@ -16,6 +16,41 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/1(화) 원유 합의 실패｜서울 재건축 속도 조절｜日 미용병원 부담금</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) OPEC+ 원유 생산 합의 실패.. 국제유가 전망은?
+2) 서울시, 전세난 우려에 재건축·재개발 속도 조절
+3) 日, 미용병원에 부담금 검토.. 필수의료 해법 될까?
+-김치형 경제뉴스 큐레이터
+-이혜인 한국경제신문 기자
+-오찬종 매일경제신문 기자
+]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261201.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:40</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261201.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 11/30(월) 앤트로픽의 진짜 가치 (김덕진 소장) | 스위스 중립국의 역설 | 두바이의 반전 | 日 갑질 승객 강제 하차 (이혜인 기자)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[텍코노미]
+앤트로픽 투자설명서 읽어보기
+- 김덕진 소장 (IT커뮤니케이션 연구소)
+
+2부
+[글로벌리포트]
+중립지키려다 안보 흔들리는 스위스
+- 이혜인 기자 (한국경제신문)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261130.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:21</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261130.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 11/30(월) 162조 미래대응기금｜야간근로 권고안</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19953,24 +19988,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_333.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_333.mp3</guid>
       <pubDate>Fri, 11 Apr 2025 16:33:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (2부) '불쾌'한 비주얼</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (2부) '불쾌'한 비주얼]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_222.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_222.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 16:31:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (1부) 유격 같은 한주</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (1부) 유격 같은 한주]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_111.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_111.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 16:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
