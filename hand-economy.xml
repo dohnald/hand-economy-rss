@@ -16,6 +16,37 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/2(수) 정유사 손실 보전 논란｜북한 물가 급등</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 석유 최고가격제 첫 보전액 1조674원.. 정유사는 반발
+2) 북한 쌀값 5.5배·환율 7배 급등.. 배경은?
+-김치형 경제뉴스 큐레이터
+-라예진 이코노미스트 기자
+
+[친절한 경제]
+한국은행은 통화량을 어떻게 조절하나요?
+- 청취자 양지민 씨]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261202.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:49</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261202.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/1(화) 재난생존법 72시간 생존배낭 - 곽재식 작가</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+재난 생존법
+72시간 생존배낭
+-곽재식 작가]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261201.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:24</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261201.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/1(화) 원유 합의 실패｜서울 재건축 속도 조절｜日 미용병원 부담금</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19970,24 +20001,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_555.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_555.mp3</guid>
       <pubDate>Fri, 11 Apr 2025 16:40:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (4부) 대통령 집무실</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (4부) 대통령 집무실]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/economy_20250411_44444.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/economy_20250411_44444.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 16:34:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (3부) 동경견문록</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (3부) 동경견문록]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_333.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_333.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 16:33:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
