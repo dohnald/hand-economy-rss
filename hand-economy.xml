@@ -16,6 +16,42 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/3(목) 825조 슈퍼예산｜공공매입임대 확대｜美 정부 엔비디아</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 825조 슈퍼예산 확정.. 내년 나라 살림은?
+2) 정부, 공공임대 공급 확대.. 전세난 해법 될까?
+3) 美 정부 엔비디아 주주 되나…트럼프, 지분 인수 검토
+-명지예 매일경제신문 기자
+-정지서 연합인포맥스 기자
+-하수정 경제 전문 기자]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261203.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:44</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261203.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/2(수) SNS 중독 책임론 (하수정 기자) | 한국 자율주행의 현주소 (윤성로 대표)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[업되는 기업] 
+SNS 중독 청소년에 
+30억씩 주는 빅테크
+-하수정 경제 전문 기자
+
+2부
+한국 자율주행이 더딘 
+진짜 이유
+-윤성로 모트라인 대표
+]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261202.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:07</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261202.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 22:05:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/2(수) 정유사 손실 보전 논란｜북한 물가 급등</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19975,32 +20011,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250412.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250412.mp3</guid>
       <pubDate>Sat, 12 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/11(금) 한국인 주방의 역사 (이종훈 작가) | 일본 샐러리맨의 변심 | 美 레스토랑 파산 | 미국인 애국소비 (한경제 기자)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1부
-[공부왕 이종훈]
-한국인 주방의 역사
-- 이종훈 스포츠 평론가 (플레이볼 작가)
-
-2부
-[글로벌 리포트]
-일본 샐러리맨의 변심 | 美 레스토랑 파산 | 미국인 애국소비
-- 한경제 기자 (한국경제신문)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250411.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250411.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (5부) 회장집과 사내 유치원 (끝)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (5부) 회장집과 사내 유치원 (끝)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_555.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250411_555.mp3</guid>
-      <pubDate>Fri, 11 Apr 2025 16:40:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
