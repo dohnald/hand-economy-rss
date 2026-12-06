@@ -16,6 +16,20 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/5(토) 빅테크 CEO들은 다릅니다 - 박정호 명지대 교수</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+[역시나 박정호]
+빅테크 CEO들은 
+다릅니다
+-박정호 명지대 교수]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261205.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:55</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261205.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/4(금) 흑자 내고도 무너진 건설사 - 박선영 교수 (동국대)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19996,23 +20010,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250415.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250415.mp3</guid>
       <pubDate>Tue, 15 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/14(월) 엔비디아 위협하는 구글 AI칩 (김덕진 소장) | 신군부의 주택정책 (김재원 쌤)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1부
-[텍코노미]
-엔비디아 위협하는 구글 AI칩
-- 김덕진 IT커뮤니케이션 연구소장
-
-2부
-[역사의 재원쌤]
-신군부의 주택정책
-- 김재원 역사커뮤니케이터 (가톨릭대 겸임교수)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250414.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250414.mp3</guid>
-      <pubDate>Mon, 14 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
