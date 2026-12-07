@@ -16,6 +16,36 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/7(월) 비트코인 폭락｜기후변화와 경제</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) ‘AI 공포’에 비트코인 일주일 새 30% 폭락
+2) 12월인데 반바지 특수.. 기후위기의 경제적 비용은
+-조미현 한국경제신문 기자
+-김근희 머니투데이신문 기자
+
+[친절한 경제]
+경기가 좋고 나쁨을 판단하는 기준은 뭔가요?
+-청취자 문 철 씨]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261207.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:56</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261207.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/6(일) K-반도체 다음은 K-전기- 권효재 대표 (코르 산업전략연구원)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+K-반도체 다음은 K-전기
+- 권효재 대표 (코르 산업전략연구원)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261206.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:53</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261206.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/5(토) 빅테크 CEO들은 다릅니다 - 박정호 명지대 교수</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19985,31 +20015,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250415.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250415.mp3</guid>
       <pubDate>Tue, 15 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[상담소] 4/15(화) 단기납 종신보험에 대해 알고 싶습니다.</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[고민사연]
-안녕하세요. 평생 종신보험은 절대 가입 안 해야지라고 생각하고 있었는데, 얼마 전에 단기납 종신보험에 대해 알게 된 후 궁금한 점이 생겼습니다. 요즘은 5년을 납입하고 5년간 거치하거나, 7년을 납입하고 3년을 거치하기만 하면 원금 대비 10% 이상의 환급액이 생긴다고 하더라구요. 그래서 검색을 해보면 '단기납 종신보험의 혜택이 좋아서 점점 사라진다'는 내용의 기사도 보이구요. 단기납 종신보험이 저축성 보험은 아니지만 저축을 하기에도 괜찮은 상품일까요? 단점은 뭐가 있을지 알고 싶습니다.]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250415.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250415.mp3</guid>
-      <pubDate>Tue, 15 Apr 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 4/15(화) 선박 탄소세 도입 | 주인 찾은 티몬 | 구글 지도 데이터</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1) IMO, 선박 탄소세 승인.. 韓 조선업계엔 호재
-2) 트럼프 “자동차 부품 관세, 시간 더 필요해”
-3) 오아시스, 티몬 인수한다.. 큐텐그룹 상황은?
-4) 구글, 또 지도 데이터 요청했다.. IT업계 긴장 ↑
-- 김치형 경제뉴스 큐레이터
-- 정지서 연합인포맥스 기자
-- 조미현 한국경제신문 기자]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250415.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250415.mp3</guid>
-      <pubDate>Tue, 15 Apr 2025 08:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
