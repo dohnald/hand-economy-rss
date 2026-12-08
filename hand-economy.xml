@@ -16,6 +16,40 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/8(화) 환율 1310원대｜해외주식 손실 이월공제｜일자리 양극화</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 환율 2년 만에 최저.. 원화 나홀로 강세 배경은?
+2) 해외주식 손실 이월공제 요구.. 가상자산과 형평성 논란
+3) AI 시대 뛰는 경력직 몸값.. 일자리 양극화 우려도
+-김치형 경제뉴스 큐레이터
+-정지서 연합인포맥스 기자
+-이혜인 한국경제신문 기자]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261208.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:47</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261208.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/7(월) AI 비서 막는 쿠팡 (김덕진 소장) | 중국 관료 숙청 | 넷플릭스 BBC 수신료 | 프랑스 독일 균열 (이혜인 기자)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[텍코노미]
+AI 비서 막아선 네이버 쿠팡
+- 김덕진 소장 (IT커뮤니케이션 연구소)
+
+2부
+[글로벌리포트]
+중국 관료 숙청｜넷플릭스 BBC 수신료｜프랑스 독일 균열
+- 이혜인 기자 (한국경제신문)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261207.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:57</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261207.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/7(월) 비트코인 폭락｜기후변화와 경제</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -19986,35 +20020,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250416.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250416.mp3</guid>
       <pubDate>Wed, 16 Apr 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 4/16(수) 추경 확대 편성 | 엔비디아 中수출 제한 | K뷰티 생태계 위기</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[깊이 있는 경제뉴스]
-1) 정부, 필수 추경 2조 더 늘렸다.. 예상 효과는?
-2) 트럼프, 엔비디아 中수출 막는다.. 주가 급락
-3) K-뷰티 인기의 그림자, 베끼기 늘고 폐업도 ↑
-- 김치형 경제뉴스 큐레이터
-- 손석우 경제뉴스 큐레이터
-
-[친절한 경제]
-선물과 옵션의
-차이가 궁금합니다]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250416.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250416.mp3</guid>
-      <pubDate>Wed, 16 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/15(화) 가상자산도 자금 세탁을 합니다 (홍원택 교수)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-가상자산도 자금 세탁을 합니다
-- 홍원택 경희대 국제학과 교수]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250415.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250415.mp3</guid>
-      <pubDate>Tue, 15 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
