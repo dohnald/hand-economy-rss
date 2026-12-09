@@ -16,6 +16,27 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/9(수) 중국 무역흑자｜中 엔비디아 칩 우회 수입｜소고기 가격 급등</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 中 무역흑자 신기록 눈앞.. 내수 침체는 여전
+2) 中 엔비디아 칩 우회 수입.. 동남아 막히자 유럽으로
+3) 한우 가격 5년 만에 최고.. 수입산도 동반 상승
+-김치형 경제뉴스 큐레이터
+-라예진 이코노미스트 기자
+
+[친절한경제]
+캐시백 포인트 회사는 어떻게 돈을 버나요?
+-청취자 박서범 씨
+
+◈ 방송시간: 평일 아침 08시 30분 ~ 08시 56분]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261209.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:52</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261209.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/8(화) 암 치료의 새로운 공식 - 박현우 교수 (연세대 생화학과)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20012,17 +20033,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250417.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250417.mp3</guid>
       <pubDate>Thu, 17 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/16(수) 중국이 희토류를 무기화 할 수 있는 진짜 이유 (김동환 원장)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-중국이 희토류를 무기화 할 수 있는 진짜 이유
-- 김동환 국제 전략자원연구원 원장]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250416.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250416.mp3</guid>
-      <pubDate>Wed, 16 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
