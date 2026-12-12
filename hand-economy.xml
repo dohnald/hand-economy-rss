@@ -16,6 +16,16 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/11(금)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[ ]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261211.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:15</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261211.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>커피타임 - 생일은 핑계고 feat. 깜짝 게스트</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20009,38 +20019,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_111.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_111.mp3</guid>
       <pubDate>Fri, 18 Apr 2025 18:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>협찬인가 - 철승아, 안 켜져</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[메이크: https://makeitbig.co.kr/
-설치문의: 010-9640-2482 ("철승아" 금지)
---------------------------------------------------------------
-다양한 산업과 직업의 뒷이야기를 파헤쳐 보는 
-'이것은 협찬인가, 콘텐츠인가'
- 
-이번 화의 주인공은 3D 설계 솔루션 솔리드웍스에 관한
-모든 서비스를 지원하는 ‘메이크’입니다. 
-
-솔리드웍스는 제조업 분야에서 제품을 설계할 때 쓰는 프로그램입니다. 
-다양한 재료의 특성과 표준화된 부품들의 정보가 모두 담겨있어서요.
-시제품을 가상으로 만들어보고, 현실에서 어떻게 작동할지 
-시뮬레이션 해볼 수도 있습니다. 
-
-‘메이크’는 이 솔리드웍스를 판매하는 공급사인데요! 
-빠르고 전문성 있는 기술 지원은 물론이고요. 
-솔리드웍스를 더 쉽고 효율적으로 활용할 수 있도록 
-추가 기능이 탑재된 솔루션도 제공하고 있습니다. 
-
-컨설팅을 통해 정부지원사업 선정도 돕고 있으니까요. 
-어차피 꼭 필요한 솔리드웍스! 
-메이크와 함께, 보다 적은 부담으로 똑똑하게 만나보시죠!.
-
-양철승, 김재열 대표님과 메이크 흥해라!]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/economy_20250418_000.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/economy_20250418_000.mp3</guid>
-      <pubDate>Fri, 18 Apr 2025 16:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
