@@ -16,6 +16,38 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/14(월) 가계부채 비율 뚝｜재산 관련 세금 비중 높다｜슈퍼 엘니뇨</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 가계부채 비율 10년 만에 최저.. 반도체 호황 효과?
+2) 재산 관련 세금 비중 OECD 1위.. 한국 세제 특징은
+3) 슈퍼 엘니뇨의 나비효과.. 물가·산업에 미칠 영향은?
+-조미현 한국경제신문 기자
+-김근희 머니투데이신문 기자
+
+[친절한 경제]
+바코드와 QR코드의 경제적 효과가 궁금해요
+- 청취자 김유미 씨]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261214.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:47</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261214.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/13(일) 돈이 녹고 있는 튀르키예 - 오종진 교수 (한국외대)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+돈이 녹고 있는 
+튀르키예 미친 물가
+- 오종진 교수 (한국외대)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261213.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:14</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261213.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/12(토) 앤트로픽의 선언, 우린 AI가 두렵다 - 박정호 명지대 교수</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -30,10 +62,13 @@
       <pubDate>Sat, 12 Dec 2026 22:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[플러스] 12/11(금)</title>
+      <title>[플러스] 12/11(금) 슈퍼 엘니뇨 맞힌 서울대 AI - 함유근 교수 (서울대 환경대학원)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[ ]]></description>
+      <description><![CDATA[1,2부
+슈퍼 엘니뇨 맞힌 서울대 AI
+내년 역대급 폭염 온다?
+- 함유근 교수 (서울대 환경대학원)]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261211.mp3" type="audio/mpeg" length="" />
       <itunes:duration>00:48:15</itunes:duration>
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261211.mp3</guid>
@@ -20006,24 +20041,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_444.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_444.mp3</guid>
       <pubDate>Fri, 18 Apr 2025 18:55:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (3부) 도박의 민족</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (3부) 도박의 민족]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_333.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_333.mp3</guid>
-      <pubDate>Fri, 18 Apr 2025 18:15:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (2부) 리스크 테이크</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (2부) 리스크 테이크]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_222.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_222.mp3</guid>
-      <pubDate>Fri, 18 Apr 2025 18:10:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
