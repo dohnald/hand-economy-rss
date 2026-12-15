@@ -16,6 +16,41 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/15(화) 국민연금 자동조정장치 논의｜65세 정년 연장｜AI 물가 착시｜가계부채</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 국민연금 자동조정장치 도입 논의.. 수령액 줄어드나?
+2) 65세 정년 연장 놓고 노사 충돌.. 핵심 쟁점은?
+3) 美 물가 상승세.. AI가 불러온 착시 효과?
+4) 가계부채 비율 80% 아래로…반도체 호황 영향
+-김치형 경제뉴스 큐레이터
+-이혜인 한국경제신문 기자
+-이재연 한겨레신문 기자]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261215.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:48</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261215.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/14(월) AI 비서 대전 (김덕진 소장) | 아시안 혐오범죄 논란 | 日 우체국 부동산 진출 | 뺨 맞은 프랑스 재벌 (이혜인 기자)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[텍코노미]
+쏟아지는 AI 비서, 어디까지 맡길 수 있나?
+-김덕진 소장 (IT커뮤니케이션 연구소)
+
+2부
+[글로벌리포트]
+美 아시안 혐오범죄 논란 | 日 우체국 부동산 진출 | 뺨 맞은 프랑스 재벌
+-이혜인 기자 (한국경제신문)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261214.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:13</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261214.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/14(월) 가계부채 비율 뚝｜재산 관련 세금 비중 높다｜슈퍼 엘니뇨</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20015,32 +20050,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250419.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250419.mp3</guid>
       <pubDate>Sat, 19 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/18(금) 비디오테이프의 표준전쟁 (이종훈 작가) | 美 학위인플레이션 | 인도 중산층의 위기 | 日편의점 성장세 (한경제 기자)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1부
-[공부왕 이종훈]
-비디오테이프의 표준전쟁
-- 이종훈 스포츠 평론가 (플레이볼 작가)
-
-2부
-[글로벌 리포트]
-美 학위인플레이션 | 인도 중산층의 위기 | 日편의점 성장세 
-- 한경제 기자 (한국경제신문)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250418.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250418.mp3</guid>
-      <pubDate>Fri, 18 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (4부) 개를 키웁시다</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (4부) 개를 키웁시다]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_444.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_250418_444.mp3</guid>
-      <pubDate>Fri, 18 Apr 2025 18:55:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
