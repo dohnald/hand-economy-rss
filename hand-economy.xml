@@ -16,6 +16,16 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>커피타임 - 저는 사회성이 떨어지는 사람입니다</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[커피타임 - 저는 사회성이 떨어지는 사람입니다]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/coffee_1220.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>01:30:50</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/coffee_1220.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>협찬인가 - 벌써 3번째지만 안경 팔러 온 거 아닙니다</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20049,17 +20059,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250423.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250423.mp3</guid>
       <pubDate>Wed, 23 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/22(화) 트럼프의 외교 정책, 세 가지에 핵심이 있습니다 (조한범 박사)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-트럼프의 외교 정책, 세 가지에 핵심이 있습니다
-- 조한범 박사 (통일연구원 석좌연구위원)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250422.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250422.mp3</guid>
-      <pubDate>Tue, 22 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
