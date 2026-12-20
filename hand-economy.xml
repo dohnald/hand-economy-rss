@@ -16,6 +16,19 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/19(토) AI 해킹 사건의 전말 - 박정호 교수 (명지대)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+[역시나 박정호]
+AI 해킹 사건의 전말
+-박정호 교수 (명지대)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261219.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:48:14</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261219.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/18(금) 네타냐후 실각 이스라엘 전환점? - 성일광 교수 (서강대)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20044,16 +20057,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250423.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250423.mp3</guid>
       <pubDate>Wed, 23 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[상담소] 4/23(수) 레버리지 인버스ETF에 투자했는데 수익률이 이상해요.</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[고민사연]
-안녕하세요. 경제 공부를 위해 항상 즐겁게 듣고 있는 애청자입니다. 인버스 ETF와 관련해서 궁금한 점이 있는데요, 코스피200 ETF나 니케이225 ETF는 지수를 따라가는 걸로 알고 있습니다. 약 1년 전쯤, 니케이 지수가 40,000포인트 정도일 때 인버스 ETF를 매수해서 보유하고 있습니다. 그런데 니케이 지수가 약 38,000포인트 정도로 매수 시점보다 5%가량 떨어졌을 때의 ETF 가격을 보니, 제가 매수한 가격보다 오히려 더 떨어져 있습니다. 심지어 마이너스 2배인 ETF인데도 말이에요. 인버스라면 가격이 반대로 움직여야 되고, 2배라면 그 폭도 2배여야 하니까, 니케이지수가 5% 떨어졌으면, 해당 ETF의 가격은 플러스 10%가 돼야하는 것 아닌가요? 혹시, 가격에 영향을 미치는 요인 중에 제가 모르는 것들이 있는지 궁금합니다.]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250423.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250423.mp3</guid>
-      <pubDate>Wed, 23 Apr 2025 13:52:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
