@@ -16,6 +16,25 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[텍코노미]
+오픈 AI 신작
+스카이다이브 공개
+- 김덕진 소장 (IT커뮤니케이션 연구소)
+
+2부
+[글로벌리포트]
+우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍
+- 이혜인 기자 (한국경제신문)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261221.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:25</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261221.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/21(월) 中 자동차 규제｜대미 투자 압박｜새벽배송 규제</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20048,16 +20067,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250424.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250424.mp3</guid>
       <pubDate>Thu, 24 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[상담소] 4/24(목) 양도소득세 신고시 경비로 인정받을 수 있는 항목은?</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[고민사연]
-안녕하세요. 보유 중인 아파트를 매도하면서 양도차액 6천만 원에 대한 양도소득세를 내야 하는 상황입니다. 제가 알기론 샷시교체와 같은 자본적 지출에 대해선 필요 경비로 양도소득세 감면을 받을 수 있는 것으로 알고 있습니다. 아파트를 매수할 당시 샷시를 포함한 전체 인테리어를 진행하였고, 총 인테리어 비용 3,000만 원 중 샷시와 화장실, 바닥 공사와 관련해 현금영수증 1,000만 원 정도를 받았습니다. 다만, 돈을 이체할 때 이에 대한 별도 표시 없이 다른 공사비용과 합계 금액을 이체했고, 당시 받은 견적서만 보관하고 있는 상태입니다. 이런 경우에도 필요 경비로 인정받을 수 있을까요?  또, 취등록세, 부동산 중개수수료외에 추가로 감면 받을 수 있는 필요 경비가 있는지도 궁금합니다. ]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250424.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250424.mp3</guid>
-      <pubDate>Thu, 24 Apr 2025 13:52:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
