@@ -16,6 +16,23 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/22(화) 노동 시장 인력 불균형｜구리·로봇 급락｜소프트뱅크 자금난</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 20년 뒤 노동시장.. 지역·산업별 인력 불균형 심화
+2) 구리·로봇 시장 동반 하락.. AI 투자 열기 식었나?
+3) AI에 승부 건 소프트뱅크 위기.. 자금 조달 부담
+-김치형 경제뉴스 큐레이터
+-이혜인 한국경제신문 기자
+-정지서 연합인포맥스 기자
+]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261222.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:19</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261222.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/21(월) 오픈AI 스카이다이브 공개 (김덕진 소장) | 우주에서 술 빚는 日 | 인도 탄광 사고 | 美 부자들 세차장 투자 열풍 (이혜인 기자)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20056,17 +20073,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425.mp3</guid>
       <pubDate>Fri, 25 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/24(목) 관세협상 포문 연 일본의 상황은? (이기태 박사)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-관세협상 포문 연 일본의 상황은?
-- 이기태 박사 (세종연구소 선임연구위원)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250424.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250424.mp3</guid>
-      <pubDate>Thu, 24 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
