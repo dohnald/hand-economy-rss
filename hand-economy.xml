@@ -16,6 +16,36 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/25(금) 美 반도체 규제｜상급종합병원｜일본 여행 특수</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 미중 무역휴전 6개월 연장.. 韓 반도체 영향은?
+2) 상급종합병원 47곳 지정.. 진료비·보험금 변화는?
+3) 한일 항공 여객 3천만 눈앞.. 엔저에 일본 여행 특수
+-정지서 연합인포맥스 기자
+-조미현 한국경제신문 기자
+-라예진 이코노미스트 기자]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261225.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:33</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261225.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/24(목) 미·중·러 밀착에 달라지는 세계질서</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+미중러 밀착에
+달라지는 세계질서
+
+-이문영 교수 (서울대 통일평화연구원)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261224.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:49</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261224.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/24(목) 금리 인상과 집값｜AI 결제｜첫 재판소원</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20020,32 +20050,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_222222.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_222222.mp3</guid>
       <pubDate>Fri, 25 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (1부) 무엇이든 물어보세요</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (1부) 무엇이든 물어보세요]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_1111111.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_1111111.mp3</guid>
-      <pubDate>Fri, 25 Apr 2025 20:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/25(금) 비디오 대여점의 흥망성쇠(이종훈 작가) | 나이키 리쇼어링 난관 | 미국인 육식 열풍 | 이상기후와 혈액(한경제 기자)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1부
-[공부왕 이종훈]
-비디오 대여점의 흥망성쇠
-- 이종훈 스포츠 평론가 (플레이볼 작가)
-
-2부
-[글로벌 리포트]
-나이키 리쇼어링 난관 | 미국인 육식 열풍 | 이상기후와 혈액
-- 한경제 기자 (한국경제신문)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250425.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250425.mp3</guid>
-      <pubDate>Fri, 25 Apr 2025 19:55:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
