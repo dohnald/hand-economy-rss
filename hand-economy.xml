@@ -16,6 +16,18 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/25(금) 산타클로스의 경제학</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+산타클로스의 경제학
+- 이종훈 작가]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261225.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:35</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261225.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>커피타임 - 크리스마스엔 노래방에 가볼까요</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20042,15 +20054,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250426.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250426.mp3</guid>
       <pubDate>Sat, 26 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>커피타임 - (3부) 일단 시작하면 짧게는 못해요</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[커피타임 - (3부) 일단 시작하면 짧게는 못해요]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_3333333.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250425_3333333.mp3</guid>
-      <pubDate>Fri, 25 Apr 2025 20:15:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
