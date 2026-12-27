@@ -45,9 +45,9 @@
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
       <description><![CDATA[커피타임 - 크리스마스엔 노래방에 가볼까요]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/1226커피타임.mp3" type="audio/mpeg" length="" />
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/coffee_1226.mp3" type="audio/mpeg" length="" />
       <itunes:duration>01:23:58</itunes:duration>
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/1226커피타임.mp3</guid>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/coffee_1226.mp3</guid>
       <pubDate>Fri, 25 Dec 2026 20:00:00 +0900</pubDate>
     </item>
     <item>
