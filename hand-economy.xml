@@ -16,6 +16,37 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/28(월) 국민연금 국장 한도 축소｜AI 해킹｜AI 슈링크플레이션</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 국민연금 국내주식 보유 한도 축소.. 증시 영향은?
+2) AI 해킹 급증.. 한국이 유독 취약한 이유는?
+3) 같은 구독료에 토큰 덜 준다 .. AI 슈링크플레이션
+-조미현 한국경제신문 기자
+-김근희 머니투데이 기자
+
+[친절한 경제]
+언제까지 주식을 사야 연말]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261228.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:21</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261228.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/27(일) 대한항공·아시아나 통합의 의미 - 양성진 작가</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+대한항공·아시아나 
+통합의 의미
+- 양성진 작가]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261227.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:22</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261227.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/26(토) 미국의 달라진 안보 전략</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -125,7 +156,8 @@
 -라예진 이코노미스트 기자
 
 [친절한 경제]
--청취자 OOO 씨]]></description>
+생산가능인구는 왜 15세부터 64세까지인가요?
+-청취자 하태경 씨]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261223.mp3" type="audio/mpeg" length="" />
       <itunes:duration>00:22:44</itunes:duration>
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261223.mp3</guid>
@@ -20026,34 +20058,6 @@ AI 기업들이 일본으로 몰리고 있습니다
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250428.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250428.mp3</guid>
       <pubDate>Mon, 28 Apr 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 4/28(월) SKT 해킹 파장 | 프랜차이즈 차액가맹금</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[깊이 있는 경제뉴스]
-1) SKT 해킹 후폭풍, 유심 대란으로 번지나.. 불안감 ↑
-2) 프랜차이즈 업계에 번진 집단소송.. 차액가맹금이란?
-- 조미현 한국경제신문 기자
-- 정지서 연합인포맥스 기자
-
-[친절한 경제]
-증권사들은 왜 금리인하
-수혜주로 분류되나요?]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250428.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250428.mp3</guid>
-      <pubDate>Mon, 28 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/27(일) 미국 빅테크는 어떤 인재들을 뽑을까? (신재은 대표)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-미국 빅테크는 어떤 인재들을 뽑을까?
-- 신재은 대표 (‘실리콘밸리 프로세스의 힘’ 저자)]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250427.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250427.mp3</guid>
-      <pubDate>Sun, 27 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
