@@ -16,6 +16,24 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/30(수) 내수 부진｜주담대 규제｜소득세 개편</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 연말 대목에도 카드 매출 급감.. 내수 부진 심화
+2) 李, 부동산·기업 대출금리 지적.. 주담대 더 조이나?
+3) 소득세 과표 조정 추진.. '스텔스 증세' 손본다
+-김치형 경제뉴스 큐레이터
+-라예진 이코노미스트 기자
+
+[친절한 경제]
+-청취자 OOO씨]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261230.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:31</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261230.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[플러스] 12/29(화) 죽어가는 일본 소도시 부활한 이유 - 박희윤 본부장 (IPARK 현대산업개발)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20052,16 +20070,6 @@ AI 기업들이 일본으로 몰리고 있습니다
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250429.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250429.mp3</guid>
       <pubDate>Tue, 29 Apr 2025 20:05:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[상담소] 4/29(화) 부모님께 생활비를 드리는 것도 증여세를 내야 하나요?</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[고민사연]
-안녕하세요. 부모님께서 물류창고 임대를 통해 매월 약 300만 원의 월세를 받아 생활하고 계시는데, 임차인이 6월 계약 만료 후 나가겠다는 통지를 받으셨습니다. 부동산에 새로운 임차인을 의뢰해 놨지만, 경기 위축으로 임차인을 구하기가 어려울 것 같습니다. 부모님은 월세로 받은 돈을 생활비 등으로 모두 쓰시고 현재 특별히 목돈을 모아놓은 상황은 아닙니다. 새로운 임차인을 못 구하면, 7월부터는 일상 생활이 힘든 상황이라 저와 동생이 생활비를 드리려고 생각하고 있는데, 이 경우 증여세를 내야하는지 만약, 세금을 내야 한다면 어디에 신고를 하고 얼마나 내야하는지 궁금합니다. 이렇게 부모님께 생활비를 드릴 때도 별도 문서 같은 걸 써야 할까요? 추가로, 언젠가 해당 물류창고를 자식들에게 증여해주실 생각이신데, 현 시점에서 부모님께 일정 지분만큼 구매할 수 있다면, 생활비를 드리는 방법과 비교했을때 절세 측면에서 어떤 방법이 유리한지, 이런 내용을 상담받으려면 어디에 문의해야 되는지도 알고 싶습니다.]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250429.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250429.mp3</guid>
-      <pubDate>Tue, 29 Apr 2025 13:52:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
