@@ -16,6 +16,19 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[플러스] 12/29(화) 죽어가는 일본 소도시 부활한 이유 - 박희윤 본부장 (IPARK 현대산업개발)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1,2부
+죽어가던 일본 소도시
+어떻게 되살아났나?
+-박희윤 본부장 (IPART 현대산업개발)]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261229.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:03</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261229.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/29(화) 대만 증시｜폐배터리｜日 LNG선</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20049,22 +20062,6 @@ AI 기업들이 일본으로 몰리고 있습니다
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250429.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250429.mp3</guid>
       <pubDate>Tue, 29 Apr 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 4/29(화) 정부 조세지출 축소 | 美 공급쇼크 우려 | 나라사랑카드 입찰 경쟁</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[깊이 있는 경제뉴스]
-1) 정부, 감세 혜택 줄인다.. 조세특례들 사라질까
-2) 美, 독립기념일용 불꽃놀이 못 구한다.. 관세 여파
-3) 美, 중국발 화물량 확 줄었다.. 관세 역풍 시작될까
-4) 은행들, 나라사랑카드 입찰 노린다.. 경쟁 이유는?
-- 김치형 경제뉴스 큐레이터
-- 정지서 연합인포맥스 기자
-- 조미현 한국경제신문 기자]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250429.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250429.mp3</guid>
-      <pubDate>Tue, 29 Apr 2025 08:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
