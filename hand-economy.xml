@@ -16,6 +16,42 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>[손경제] 12/31(목) 네이버·두나무 합병 무산｜美 AI 규제｜탈석탄｜친환경 항공유</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[[깊이 있는 경제뉴스]
+1) 네이버·두나무 기업결합 불허.. 공정위 판단은?
+2) 美 민주당, AI 규제 입법 추진.. 빅테크 영향은?
+3) 석탄발전 폐지 추진.. 발전사 9조 손실 주장
+4) 친환경 항공유 의무화.. 항공권 가격 오를까?
+-김근희 머니투데이 기자
+-정지서 연합인포맥스 기자
+-하수정 경제 전문 기자]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261231.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:22:26</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20261231.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 08:30:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[플러스] 12/30(수) 미국 반품 대란 (하수정 경제 전문 기자)｜위기의 자영업 (이장원 세무사)</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[1부
+[업되는기업]
+반품의 나라
+미국이 달라진다
+- 하수정 경제 전문 기자
+
+2부
+벼랑 끝 자영업
+현실적 돌파구는?
+- 이장원 세무사]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261230.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>00:47:19</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20261230.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 12/30(수) 내수 부진｜주담대 규제｜소득세 개편</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20041,35 +20077,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250430.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250430.mp3</guid>
       <pubDate>Wed, 30 Apr 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 4/30(수) 자동차 관세 완화 | 해외펀드 직접 판매 | 가덕도신공항</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[깊이 있는 경제뉴스]
-1) 부품 관세 2년간 완화... 한숨 돌린 車업계
-2) 해외자산운용사, 펀드 직접 팔기로... 증권사 반발
-3) 가덕도 신공항, 29년 개항은 사실상 무산
-- 김치형 경제뉴스 큐레이터
-- 손석우 경제뉴스 큐레이터
-
-[친절한 경제]
-채권 예상수익률과 표면금리
-어떻게 다른 건가요?]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250430.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250430.mp3</guid>
-      <pubDate>Wed, 30 Apr 2025 08:30:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[플러스] 4/29(화) AI 기업들이 일본으로 몰리고 있습니다 (서병수 위원)</title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[1,2부
-AI 기업들이 일본으로 몰리고 있습니다
-- 서병수 애널리스트]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250429.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYPLUS_20250429.mp3</guid>
-      <pubDate>Tue, 29 Apr 2025 20:05:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
