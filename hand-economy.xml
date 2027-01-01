@@ -16,6 +16,16 @@
       <itunes:email>mbcrpod@gmail.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>커피타임 - 최우수상 수상소감 풀버전 공개합니다</title>
+      <itunes:author>iMBC</itunes:author>
+      <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
+      <description><![CDATA[커피타임 - 최우수상 수상소감 풀버전 공개합니다]]></description>
+      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/coffee_0102.mp3" type="audio/mpeg" length="" />
+      <itunes:duration>01:28:43</itunes:duration>
+      <guid>https://podcastfiledown.imbc.com/originaldata/economy/coffee_0102.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[손경제] 1/1(금)</title>
       <itunes:author>iMBC</itunes:author>
       <link>https://miniwebapp.imbc.com/index?service=podcast&amp;program=1000671100000100000</link>
@@ -20054,22 +20064,6 @@ w. 오승훈 아나운서]]></description>
       <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250501.mp3" type="audio/mpeg" length="" />
       <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMYCOUNSEL_20250501.mp3</guid>
       <pubDate>Thu, 01 May 2025 13:52:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[손경제] 5/1(목) 美 경제 역성장 | 근로소득세 부담 | 치매머니 | 보험 수수료 개편 </title>
-      <itunes:author>iMBC</itunes:author>
-      <link>https://mini.imbc.com/index_v3.html?service=podcast&amp;program=1000671100000100000</link>
-      <description><![CDATA[[깊이 있는 경제뉴스]
-1) 미국 1분기 GDP, 3년 만에 역성장.. 美 반응은?
-2) 근로소득세 연 10% 늘었다.. 정계, 개편 논의
-3) 日, 치매 환자 자금 묶인다.. ‘치매머니’ 대책은?
-4) 보험 판매수수료, 7년 분납으로 개편.. 이유는?
-- 손석우 경제뉴스 큐레이터
-- 서은영 경제뉴스 큐레이터
-- 김현우 행복자산관리연구소 소장]]></description>
-      <enclosure url="https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250501.mp3" type="audio/mpeg" length="" />
-      <guid>https://podcastfiledown.imbc.com/originaldata/economy/ECONOMY_20250501.mp3</guid>
-      <pubDate>Thu, 01 May 2025 08:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
